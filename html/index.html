@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Server Loading</title>
+    <link rel="stylesheet" href="css/style.css?v=20260615" />
+</head>
+<body>
+    <div id="custom-cursor"></div>
+    <div id="background"></div>
+    <div id="overlay"></div>
+
+
+    <div id="progress-bar-wrap">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div class="audio-dock">
+        <button id="audio-toggle" class="audio-btn" type="button" aria-label="Přehrát nebo pozastavit">❚❚</button>
+        <button id="audio-mute" class="audio-btn" type="button" aria-label="Zapnout nebo vypnout zvuk">🔊</button>
+        <input id="audio-volume" class="audio-volume" type="range" min="0" max="100" step="1" value="20" aria-label="Hlasitost" />
+        <span id="slide-counter"></span>
+    </div>
+
+    <script src="js/config.js?v=20260615"></script>
+    <script src="js/app.js?v=20260615"></script>
+</body>
+</html>
